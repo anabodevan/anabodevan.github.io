@@ -1,12 +1,12 @@
 [
   {
+    "listing": "/projects/projects.html",
+    "items": []
+  },
+  {
     "listing": "/posts/posts.html",
     "items": [
       "/posts/1126_replication1/index.html"
     ]
-  },
-  {
-    "listing": "/projects/projects.html",
-    "items": []
   }
 ]
