@@ -1,0 +1,20 @@
+{
+  "index.qmd": {
+    "index.html": "f3cea7a9"
+  },
+  "about.qmd": {
+    "about.html": "c8d31432"
+  },
+  "posts/posts.qmd": {
+    "posts.html": "9cab558f"
+  },
+  "projects/projects.qmd": {
+    "projects.html": "9a9869d3"
+  },
+  "posts/1126_econgrowth/index.qmd": {
+    "index.html": "55854121"
+  },
+  "posts/1126_replication1/index.qmd": {
+    "index.html": "e009958e"
+  }
+}

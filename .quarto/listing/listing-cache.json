@@ -1,0 +1,12 @@
+{
+  "listingMap": {
+    "posts\\posts.qmd": [
+      "posts/**/*.qmd",
+      "posts\\**\\*.qmd",
+      "/**/*.qmd"
+    ],
+    "projects\\projects.qmd": [
+      "projects/**/*.qmd"
+    ]
+  }
+}
