@@ -74,6 +74,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
 <link rel="stylesheet" href="styles.css">
@@ -86,6 +87,10 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./static/profile/jellyfish-2.jpeg" alt="" class="navbar-logo light-content">
+    <img src="./static/profile/jellyfish-2.jpeg" alt="" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Ana Bodevan</span>
     </a>
@@ -100,11 +105,11 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./posts/posts.html"> 
+    <a class="nav-link" href="./posts/index.html"> 
 <span class="menu-text">Blog</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./projects/projects.html"> 
+    <a class="nav-link" href="./projects/index.html"> 
 <span class="menu-text">Projects</span></a>
   </li>  
 </ul>
@@ -146,18 +151,25 @@ ul.task-list li input[type="checkbox"] {
   <div class="about-contents"><main class="content" id="quarto-document-content" tabindex="-1">
 <section id="hello-world" class="level3">
 <h3 data-anchor-id="hello-world"><strong>Hello, world</strong></h3>
-<p>International analyst and aspiring computation social scientist. In this website, I present my <a href="./projects/projects.html">Projects</a> and <a href="./posts/posts.html">Blog</a> on economics, public policy, and data science.</p>
-<section id="education" class="level4">
-<h4 data-anchor-id="education">Education</h4>
-<p>M.Sc. in Economics, Data and Policy | Central European University, AT | 2027-2029</p>
-<p>B.A in International Relations | University of Calgary, CA | 2020 - 2024</p>
-</section>
+<p>International Relations professional from Brazil. I like <strong>data science</strong>, <strong>development economics</strong> and <strong>impact evaluation</strong>. Incoming Masters student at CEU, currently working in a Houston-based family office.</p>
+<hr>
 <section id="experience" class="level4">
 <h4 data-anchor-id="experience">Experience</h4>
-<p>Research and Communications Lead | Mirante Partners, US | 2026</p>
-<p>Co-Founder | Veredas Real Estate, BR | 2021 - 2025</p>
-<p>Research Intern, Assets Team | XPInc, BR | 2023</p>
-<p>Strategy Analyst | Joberfer, CA | 2021 - 2022</p>
+<p><strong>Research and Comms</strong> <strong>Assistant</strong> @ Mirante Partners, 2026 - Present</p>
+<p><strong>Co-Founder</strong> @ Veredas Negócios Imobiliários, 2022 - 2026</p>
+<p><strong>Research Intern</strong>, Assets @ XPInc, 2023</p>
+<p><strong>Strategy Analyst</strong> @ Joberfer, 2022 - 2023</p>
+<hr>
+</section>
+<section id="education" class="level4">
+<h4 data-anchor-id="education">Education</h4>
+<p><strong>M.A in Economy, Data, and Policy</strong> @ Central European University, 2027 - 2029</p>
+<p><strong>B.A in International Relations</strong> @ University of Calgary, 2020 - 2024</p>
+<p><strong>Complementary Coursework</strong>:</p>
+<ul>
+<li><p>Impact Evaluation of Social Programs and Policy @ JPAL-LAC, 2025</p></li>
+<li><p>Advanced Text-as-Data @ UERJ</p></li>
+</ul>
 
 
 </section>
@@ -232,6 +244,24 @@ ul.task-list li input[type="checkbox"] {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -246,6 +276,12 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
           if (!link.classList.contains('no-external-icon')) {
           }
         }
@@ -647,7 +683,7 @@ ul.task-list li input[type="checkbox"] {
       <ul class="footer-items list-unstyled">
     <li class="nav-item">
     <a class="nav-link" href="https://www.flaticon.com/free-icons/jellyfish">
-<p>favicon by Magnific</p>
+<p>favicon by Flaticon</p>
 </a>
   </li>  
 </ul>
@@ -658,4 +694,5 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

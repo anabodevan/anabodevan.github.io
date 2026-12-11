@@ -8,5 +8,15 @@
     "items": [
       "/posts/1126_replication1/index.html"
     ]
+  },
+  {
+    "listing": "/projects/index.html",
+    "items": []
+  },
+  {
+    "listing": "/posts/index.html",
+    "items": [
+      "/posts/1126_replication1/index.html"
+    ]
   }
 ]

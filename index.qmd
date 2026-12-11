@@ -19,20 +19,30 @@ toc: false
 
 ### **Hello, world**
 
-International analyst and aspiring computation social scientist. In this website, I present my [Projects](projects/projects.qmd) and [Blog](posts/posts.qmd) on economics, public policy, and data science.
+International Relations professional from Brazil. I like **data science**, **development economics** and **impact evaluation**. Incoming Masters student at CEU, currently working in a Houston-based family office.
 
-#### Education
-
-M.Sc. in Economics, Data and Policy \| Central European University, AT \| 2027-2029
-
-B.A in International Relations \| University of Calgary, CA \| 2020 - 2024
+------------------------------------------------------------------------
 
 #### Experience
 
-Research and Communications Lead \| Mirante Partners, US \| 2026
+**Research and Comms** **Assistant** \@ Mirante Partners, 2026 - Present
 
-Co-Founder \| Veredas Real Estate, BR \| 2021 - 2025
+**Co-Founder** \@ Veredas Negócios Imobiliários, 2022 - 2026
 
-Research Intern, Assets Team \| XPInc, BR \| 2023
+**Research Intern**, Assets \@ XPInc, 2023
 
-Strategy Analyst \| Joberfer, CA \| 2021 - 2022
+**Strategy Analyst** \@ Joberfer, 2022 - 2023
+
+------------------------------------------------------------------------
+
+#### Education
+
+**M.A in Economy, Data, and Policy** \@ Central European University, 2027 - 2029
+
+**B.A in International Relations** \@ University of Calgary, 2020 - 2024
+
+**Complementary Coursework**:
+
+- Impact Evaluation of Social Programs and Policy @ JPAL-LAC, 2025
+
+- Advanced Text-as-Data @ UERJ
