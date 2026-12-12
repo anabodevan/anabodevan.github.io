@@ -1,22 +1,15 @@
 [
   {
-    "listing": "/projects/projects.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/posts.html",
+    "listing": "/index.html",
     "items": [
-      "/posts/1126_replication1/index.html"
+      "/blog/second-post/index.html",
+      "/blog/first-post/index.html"
     ]
   },
   {
-    "listing": "/projects/index.html",
-    "items": []
-  },
-  {
-    "listing": "/posts/index.html",
+    "listing": "/blog/index.html",
     "items": [
-      "/posts/1126_replication1/index.html"
+      "/blog/post1/index.html"
     ]
   }
 ]

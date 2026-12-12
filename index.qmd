@@ -1,48 +1,25 @@
 ---
-title: "Ana Bodevan"
-image: 'static/profile/profile.jpg'
-
-about:
-  template: trestles
-  image-shape: round
-  image-width: 15em
-  links:
-    - icon: linkedin
-      text: LinkedIn
-      href: "www.linkedin.com/in/analuisabodevan"
-    - icon: github
-      text: Github
-      href: "https://github.com/anabodevan"
-comments: false
+title: ""
+page-layout: article
+listing:
+  - id: blog
+    contents:
+    - "blog/**/*.qmd"
+    - "!blog/index.qmd"
+    type: grid
+    fields: [image, date, title, subtitle, categories]
+    sort: "date desc"
+    sort-ui: false
+    filter-ui: false
+    max-items: 3
 toc: false
 ---
 
-### **Hello, world**
+# Welcome to my Blogpholio!
 
-International Relations professional from Brazil. I like **data science**, **development economics** and **impact evaluation**. Incoming Masters student at CEU, currently working in a Houston-based family office.
+My name is Ana, and I am a incoming masters students in **Economics, Data and Policy at CEU** and aspiring computational social scientist. I am interested in **elections**, **human development**, **social impact evaluation**. You can read my **Blog** and check out my **Portfolio** for featured projects.
 
-------------------------------------------------------------------------
+<br>
 
-#### Experience
-
-**Research and Comms** **Assistant** \@ Mirante Partners, 2026 - Present
-
-**Co-Founder** \@ Veredas Negócios Imobiliários, 2022 - 2026
-
-**Research Intern**, Assets \@ XPInc, 2023
-
-**Strategy Analyst** \@ Joberfer, 2022 - 2023
-
-------------------------------------------------------------------------
-
-#### Education
-
-**M.A in Economy, Data, and Policy** \@ Central European University, 2027 - 2029
-
-**B.A in International Relations** \@ University of Calgary, 2020 - 2024
-
-**Complementary Coursework**:
-
-- Impact Evaluation of Social Programs and Policy @ JPAL-LAC, 2025
-
-- Advanced Text-as-Data @ UERJ
+::: {#blog}
+:::

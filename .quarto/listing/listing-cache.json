@@ -11,6 +11,16 @@
     ],
     "projects\\index.qmd": [
       "projects/**/*.qmd"
+    ],
+    "index.qmd": [
+      "posts/**/*.qmd",
+      "blog/**/*.qmd",
+      "!blog/index.qmd"
+    ],
+    "blog\\index.qmd": [
+      "blog/**/*.qmd",
+      "blog\\**\\*.qmd",
+      "/**/*.qmd"
     ]
   }
 }

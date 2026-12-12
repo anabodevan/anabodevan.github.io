@@ -13,15 +13,13 @@ website:
     logo: static/profile/jellyfish-2.jpeg
     search: false
     left:
-      - href: index.qmd
-        text: Home
-      - href: posts/index.qmd
-        text: Blog
-      - href: projects/index.qmd
-        text: Projects
+      - href: blog\index.qmd
+        text: /blog
     tools:
       - icon: github
         href: https://github.com/anabodevan
+      - icon: linkedin
+        href: https://linkedin.com/in/analuisabodevan
   page-footer:
     left: >-
      &#169; 2026 Ana Bodevan &#8729; Made with [Quarto](https://quarto.org)

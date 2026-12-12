@@ -22,5 +22,14 @@
   },
   "projects/index.qmd": {
     "index.html": "a56e54ed"
+  },
+  "blog/index.qmd": {
+    "index.html": "c571dad8"
+  },
+  "blog/post1/index.qmd": {
+    "index.html": "c830cba5"
+  },
+  "blog/first-post/index.qmd": {
+    "index.html": "63e6f6f4"
   }
 }
