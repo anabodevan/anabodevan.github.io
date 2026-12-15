@@ -1,0 +1,6 @@
+- title: "Reproducing The Economist indicators"
+  path: https://anabodevan.github.io/theeconomist-indicators/
+  image: images/theconomist-indicators.png
+  description: " Reproducing The Economist’ 2026 Economic data, commodities and markets table"
+  categories: [r, reproduction, economics]
+  date: "2026-12-15"

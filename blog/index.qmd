@@ -2,7 +2,7 @@
 title: "Blog"
 listing:
   id: blog
-  contents: /**/*.qmd
+  contents: "*/*.qmd"
   sort: "date desc"
   type: grid
   max-items: 999

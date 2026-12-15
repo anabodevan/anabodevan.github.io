@@ -1,0 +1,16 @@
+
+# Evita reexecutar códigos antigos ao renderizar o site
+freeze: true
+
+# Banner no topo do post com título, data, autor e categorias
+title-block-banner: true
+
+# Índice lateral (Table of Contents)
+toc: true
+toc-location: right
+
+# Configurações de código (útil para R, Python, Julia)
+execute:
+  echo: true
+  warning: false
+  message: false

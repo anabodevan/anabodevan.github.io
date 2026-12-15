@@ -31,5 +31,8 @@
   },
   "blog/first-post/index.qmd": {
     "index.html": "63e6f6f4"
+  },
+  "blog/second-post/index.qmd": {
+    "index.html": "d40801a9"
   }
 }

@@ -1,25 +1,19 @@
 ---
-title: ""
+title: "Welcome to my Blogpholio!"
 page-layout: article
-listing:
-  - id: blog
-    contents:
-    - "blog/**/*.qmd"
-    - "!blog/index.qmd"
-    type: grid
-    fields: [image, date, title, subtitle, categories]
-    sort: "date desc"
-    sort-ui: false
-    filter-ui: false
-    max-items: 3
+about:
+  template: jolla
+  image: static/profile/profile.jpg
+  image-shape: round
+  image-width: 15em
+  links:
+  - icon: envelope-fill
+    href: "mailto:anabodevan@github.io"
+  - icon: github
+    href: https://github.com/anabodevan
+  - icon: linkedin
+    href: https://linkedin.com/in/analuisabodevan
 toc: false
 ---
 
-# Welcome to my Blogpholio!
-
-My name is Ana, and I am a incoming masters students in **Economics, Data and Policy at CEU** and aspiring computational social scientist. I am interested in **elections**, **human development**, **social impact evaluation**. You can read my **Blog** and check out my **Portfolio** for featured projects.
-
-<br>
-
-::: {#blog}
-:::
+My name is Ana, and I am an incoming master's student in **Economics, Data and Policy at CEU**. I am interested in **strategic studies**, **development economics**, and **impact evaluation**. You can read my **Blog** and check out my **Projects**.

@@ -3,13 +3,23 @@
     "listing": "/index.html",
     "items": [
       "/blog/second-post/index.html",
-      "/blog/first-post/index.html"
+      "/blog/first-post/index.html",
+      "/projects/index.html"
     ]
   },
   {
     "listing": "/blog/index.html",
     "items": [
-      "/blog/post1/index.html"
+      "/blog/second-post/index.html",
+      "/blog/first-post/index.html"
     ]
+  },
+  {
+    "listing": "/posts/index.html",
+    "items": []
+  },
+  {
+    "listing": "/projects/index.html",
+    "items": []
   }
 ]

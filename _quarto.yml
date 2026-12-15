@@ -2,10 +2,6 @@ project:
   type: website
   output-dir: docs
 
-render:
-  - "*.qmd"
-  - "posts/**/*.qmd"
-
 website:
   title: "Ana Bodevan"
   favicon: static/profile/jellyfish.png
@@ -15,6 +11,8 @@ website:
     left:
       - href: blog\index.qmd
         text: /blog
+      - href: projects\index.qmd
+        text: /projects
     tools:
       - icon: github
         href: https://github.com/anabodevan

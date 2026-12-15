@@ -10,17 +10,26 @@
       "/**/*.qmd"
     ],
     "projects\\index.qmd": [
-      "projects/**/*.qmd"
+      "projects/**/*.qmd",
+      "*/*.qmd",
+      "projects.yml",
+      "projects/projects.yml"
     ],
     "index.qmd": [
       "posts/**/*.qmd",
       "blog/**/*.qmd",
-      "!blog/index.qmd"
+      "!blog/index.qmd",
+      "projects/**/*.qmd",
+      "!projects/index.qmd",
+      "!projects/**/*.qmd",
+      "projects/index.qmd",
+      "projects/index.qmd\""
     ],
     "blog\\index.qmd": [
       "blog/**/*.qmd",
       "blog\\**\\*.qmd",
-      "/**/*.qmd"
+      "/**/*.qmd",
+      "*/*.qmd"
     ]
   }
 }
