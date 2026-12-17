@@ -1,6 +1,13 @@
 - title: "Reproducing The Economist indicators"
-  path: https://anabodevan.github.io/theeconomist-indicators/
-  image: images/theconomist-indicators.png
-  description: " Reproducing The Economist’ 2026 Economic data, commodities and markets table"
+  path: https://anabodevan.github.io/the-economist-indicators/
+  image: images/theeconomist-indicators.png
+  description: "Reproducing The Economist’ 2026 Economic data, commodities and markets table"
   categories: [r, reproduction, economics]
   date: "2026-12-15"
+
+- title: "US–China Demography"
+  path: https://anabodevan.github.io/us-china-demography/
+  image: images\us_population_scenarios.png
+  description: "Population Dynamics and Demographic Aging, 2025–2100"
+  categories: [r, demography]
+  date: "2026-12-17"

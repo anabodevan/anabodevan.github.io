@@ -14,8 +14,3 @@ execute:
   echo: true
   warning: false
   message: false
-
-# Aparência e links de código
-code-fold: show
-code-tools: true
-code-copy: true
