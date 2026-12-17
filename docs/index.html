@@ -37,6 +37,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./static/profile/jellyfish.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -46,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-9f74dab1d7260e5c009d55aa915c7361.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-74735c2443eca8c42d37a7fb59c3b154.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-790883ba229e1b641863d3c621213101.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -74,8 +76,82 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-projects .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-image','listing-description','listing-categories','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-image","listing-description","listing-categories","listing-date"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-projects'] = new List('listing-projects', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-blog .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-blog'] = new List('listing-blog', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -134,8 +210,127 @@ ul.task-list li input[type="checkbox"] {
   </div>
 </header><main class="content" id="quarto-document-content" tabindex="-1">
 <p>My name is Ana, and I am an incoming master’s student in <strong>Economics, Data and Policy at CEU</strong>. I am interested in <strong>strategic studies</strong>, <strong>development economics</strong>, and <strong>impact evaluation</strong>. You can read my <strong>Blog</strong> and check out my <strong>Projects</strong>.</p>
+<section id="projects" class="level2">
+<h2 data-anchor-id="projects">Projects</h2>
+<div id="listing-projects" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="ciUyQ2RlbW9ncmFwaHk=" data-listing-date-sort="1797476400000">
+<div class="thumbnail"><a href="https://anabodevan.github.io/us-china-demography/" class="no-external-icon">
+<img loading="lazy" src="projects\images\us_population_scenarios.png" class="thumbnail-image">
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://anabodevan.github.io/us-china-demography/" class="no-external-icon">US–China Demography</a>
+</h3>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('cg=='); return false;">r</div>
+<div class="listing-category" onclick="window.quartoListingCategory('ZGVtb2dyYXBoeQ=='); return false;">demography</div>
+</div>
+<div class="listing-description">
+<a href="https://anabodevan.github.io/us-china-demography/" class="no-external-icon">
+<p>Population Dynamics and Demographic Aging, 2025–2100</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="https://anabodevan.github.io/us-china-demography/" class="no-external-icon">
+<div class="listing-date">
+Dec 17, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="ciUyQ3JlcHJvZHVjdGlvbiUyQ2Vjb25vbWljcw==" data-listing-date-sort="1797303600000">
+<div class="thumbnail"><a href="https://anabodevan.github.io/the-economist-indicators/" class="no-external-icon">
+<img loading="lazy" src="projects\images\theeconomist-indicators.png" class="thumbnail-image">
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://anabodevan.github.io/the-economist-indicators/" class="no-external-icon">Reproducing The Economist indicators</a>
+</h3>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('cg=='); return false;">r</div>
+<div class="listing-category" onclick="window.quartoListingCategory('cmVwcm9kdWN0aW9u'); return false;">reproduction</div>
+<div class="listing-category" onclick="window.quartoListingCategory('ZWNvbm9taWNz'); return false;">economics</div>
+</div>
+<div class="listing-description">
+<a href="https://anabodevan.github.io/the-economist-indicators/" class="no-external-icon">
+<p>Reproducing The Economist’ 2026 Economic data, commodities and markets table</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="https://anabodevan.github.io/the-economist-indicators/" class="no-external-icon">
+<div class="listing-date">
+Dec 15, 2026
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="blog" class="level2">
+<h2 data-anchor-id="blog">Blog</h2>
+<div id="listing-blog" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="U2NpZW5jZSUyQ0RhdGE=" data-listing-date-sort="1621738800000" data-listing-file-modified-sort="1797110550816" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="263">
+<div class="thumbnail"><a href="./blog/second-post/index.html" class="no-external-icon">
+<img loading="lazy" src="./blog/second-post/cover.jpg" class="thumbnail-image">
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./blog/second-post/index.html" class="no-external-icon">Second Post</a>
+</h3>
+<div class="listing-description">
+<a href="./blog/second-post/index.html" class="no-external-icon">
+<p>Post description for second post</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./blog/second-post/index.html" class="no-external-icon">
+<div class="listing-date">
+May 23, 2021
+</div>
+<div class="listing-author">
+Alicia
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="U2NpZW5jZSUyQ1RlY2hub2xvZ3k=" data-listing-date-sort="1621652400000" data-listing-file-modified-sort="1797110550825" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="198">
+<div class="thumbnail"><a href="./blog/first-post/index.html" class="no-external-icon">
+<img loading="lazy" src="./blog/first-post/cover.jpg" class="thumbnail-image">
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./blog/first-post/index.html" class="no-external-icon">First Post</a>
+</h3>
+<div class="listing-description">
+<a href="./blog/first-post/index.html" class="no-external-icon">
+<p>Post description for first post</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./blog/first-post/index.html" class="no-external-icon">
+<div class="listing-date">
+May 22, 2021
+</div>
+<div class="listing-author">
+Alicia
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 
 
+</section>
 </main> 
   <hr class="about-sep">
    <div class="about-links">

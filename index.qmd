@@ -1,6 +1,5 @@
 ---
 title: "Welcome to my Blogpholio!"
-page-layout: article
 about:
   template: jolla
   image: static/profile/profile.jpg
@@ -14,6 +13,29 @@ about:
   - icon: linkedin
     href: https://linkedin.com/in/analuisabodevan
 toc: false
+page-layout: article
+listing:
+  - id: projects
+    contents: projects/projects.yml
+    type: default
+    max-items: 3
+    sort: date desc
+  - id: blog
+    contents: "blog/*/index.qmd"
+    sort: "date desc"
+    type: default
+    max-items: 3
 ---
 
 My name is Ana, and I am an incoming master's student in **Economics, Data and Policy at CEU**. I am interested in **strategic studies**, **development economics**, and **impact evaluation**. You can read my **Blog** and check out my **Projects**.
+
+
+## Projects
+
+:::{#projects}
+:::
+
+## Blog
+
+:::{#blog}
+:::

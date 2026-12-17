@@ -23,7 +23,10 @@
       "!projects/index.qmd",
       "!projects/**/*.qmd",
       "projects/index.qmd",
-      "projects/index.qmd\""
+      "projects/index.qmd\"",
+      "projects/project.yml",
+      "blog/*/index.qmd",
+      "projects/projects.yml"
     ],
     "blog\\index.qmd": [
       "blog/**/*.qmd",

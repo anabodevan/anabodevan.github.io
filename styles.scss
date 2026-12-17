@@ -3,7 +3,7 @@
 
 // Deep blue palette
 $blue-deep: #0f294a; // Primary deep oceanic blue
-$blue-abyss: #08182e; // Darker midnight blue for navbar & hover states
+$blue-abyss: #102747; // Darker midnight blue for navbar & hover states
 $blue-soft: #eef4fa; // Subtle icy-blue tint for inline code & callouts
 $blue-border: #b8cde3; // Muted slate-blue for borders and dividers
 $blue-highlight: #7dd3fc; // Crisp sky-blue accent for dark navbar active links
@@ -67,25 +67,58 @@ a:hover {
     text-decoration-thickness: 2px;
 }
 
-.quarto-post .thumbnail:empty {
-    display: none;
+/* Keep listing blocks aligned cleanly */
+#blog,
+#projects,
+.quarto-listing {
+    width: 100%;
+    max-width: 100%;
+    text-align: left;
 }
 
-.quarto-post .body {
+/* Fix jolla centering bleeding into listing titles & metadata */
+.quarto-listing .quarto-post .body,
+.quarto-listing .quarto-post .metadata,
+.quarto-listing .quarto-post .listing-title,
+.quarto-listing .quarto-post .listing-description,
+.quarto-listing .quarto-post .listing-categories {
+    text-align: left !important;
+}
+
+.quarto-listing .quarto-post .body {
     padding-left: 0;
 }
 
-// Keep listing blocks aligned flush with main text column
-#blog,
-.quarto-listing {
-    margin-left: 0 !important;
-    padding-left: 0 !important;
-    max-width: 100%;
+/* Uniform thumbnail sizing across projects and blog posts */
+.quarto-listing .quarto-post .thumbnail:empty {
+    display: none;
 }
 
-#projects,
-.quarto-listing {
-    margin-left: 0 !important;
-    padding-left: 0 !important;
-    max-width: 100%;
+.quarto-listing .quarto-post .thumbnail img {
+    width: 160px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid $blue-border;
+}
+
+/* Clean category pills */
+.quarto-listing .quarto-post .listing-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    justify-content: flex-start !important;
+    margin-top: 0.35rem;
+    margin-bottom: 0.5rem;
+}
+
+.quarto-listing .quarto-post .listing-category {
+    background-color: $blue-soft;
+    color: $blue-deep;
+    border: 1px solid $blue-border;
+    border-radius: 999px;
+    padding: 0.1rem 0.55rem;
+    font-size: 0.72rem;
+    font-weight: 500;
+    opacity: 1;
 }
