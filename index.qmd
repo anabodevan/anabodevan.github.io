@@ -1,19 +1,17 @@
 ---
 title: "Welcome to my Blogpholio!"
 about:
-  template: jolla
+  template: solana
   image: static/profile/profile.jpg
   image-shape: round
   image-width: 15em
   links:
-  - icon: envelope-fill
-    href: "mailto:anabodevan@github.io"
-  - icon: github
-    href: https://github.com/anabodevan
-  - icon: linkedin
-    href: https://linkedin.com/in/analuisabodevan
-toc: false
-page-layout: article
+    - icon: envelope-fill
+      href: "mailto:anabodevan@github.io"
+    - icon: github
+      href: https://github.com/anabodevan
+    - icon: linkedin
+      href: https://linkedin.com/in/analuisabodevan
 listing:
   - id: projects
     contents: projects/projects.yml
@@ -25,17 +23,22 @@ listing:
     sort: "date desc"
     type: default
     max-items: 3
+toc: false
 ---
 
 My name is Ana, and I am an incoming master's student in **Economics, Data and Policy at CEU**. I am interested in **strategic studies**, **development economics**, and **impact evaluation**. You can read my **Blog** and check out my **Projects**.
 
 
-## Projects
+## Recent Projects
+
+<br>
 
 :::{#projects}
 :::
 
-## Blog
+## Recent Blog Posts
+
+<br>
 
 :::{#blog}
 :::

@@ -6,7 +6,7 @@ website:
   title: "Ana Bodevan"
   favicon: static/profile/jellyfish.png
   navbar:
-    logo: static/profile/jellyfish-2.jpeg
+    logo: static/profile/jellyfish.png
     search: false
     left:
       - href: blog\index.qmd

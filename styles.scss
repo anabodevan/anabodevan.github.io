@@ -3,14 +3,15 @@
 
 // Deep blue palette
 $blue-deep: #0f294a; // Primary deep oceanic blue
-$blue-abyss: #102747; // Darker midnight blue for navbar & hover states
-$blue-soft: #eef4fa; // Subtle icy-blue tint for inline code & callouts
+$blue-abyss: #102747; // Darker midnight blue for headings & active states
+$blue-soft: #eef4fa; // Subtle icy-blue tint for inline code, pills & callouts
 $blue-border: #b8cde3; // Muted slate-blue for borders and dividers
-$blue-highlight: #7dd3fc; // Crisp sky-blue accent for dark navbar active links
+$blue-highlight: #1d4ed8; // Noticeable blue accent for hovers & active links on light surfaces
 
-// Layout & margins
-$grid-body-width: 950px; // Widens the central text column (default: 800px)
-$grid-margin-width: 200px; // Narrows the right-hand margin/TOC column (default: 250px)
+// Surface & layout
+$surface-offwhite: #f8fafd; // Unified page & navbar background
+$grid-body-width: 950px;
+$grid-margin-width: 200px;
 
 // Font families
 $font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -24,13 +25,14 @@ $headings-font-weight: 700;
 $headings-color: $blue-abyss;
 
 // Core theme & link colors
+$body-bg: $surface-offwhite;
 $primary: $blue-deep;
 $link-color: $blue-deep;
-$link-hover-color: $blue-abyss;
+$link-hover-color: $blue-highlight;
 
-// Navigation & Table of Contents
-$navbar-bg: $blue-abyss;
-$navbar-fg: #ffffff;
+// Navigation & Table of Contents (unified with page background)
+$navbar-bg: $surface-offwhite;
+$navbar-fg: $blue-abyss;
 $navbar-hl: $blue-highlight;
 $toc-active-border: $blue-deep;
 $toc-color: #334e68;
@@ -38,7 +40,7 @@ $toc-color: #334e68;
 // Inline code & code blocks
 $code-bg: $blue-soft;
 $code-color: $blue-abyss;
-$code-block-bg: #f6f9fc;
+$code-block-bg: #f2f6fb;
 $code-block-border-left: $blue-deep;
 
 /*-- scss:rules --*/
@@ -49,14 +51,24 @@ h3,
     letter-spacing: -0.02em;
 }
 
+.navbar {
+    border-bottom: 1px solid $blue-border;
+    box-shadow: none;
+}
+
 .navbar-title {
     font-family: $headings-font-family;
     font-weight: 700;
+    color: $blue-abyss;
 }
 
 h2 {
     border-bottom: 1px solid $blue-border;
     padding-bottom: 0.25rem;
+}
+
+h3 {
+    color: $blue-deep;
 }
 
 .callout {
@@ -65,6 +77,78 @@ h2 {
 
 a:hover {
     text-decoration-thickness: 2px;
+}
+
+/* Navbar links on light surface */
+.navbar .nav-link {
+    color: $blue-abyss;
+    transition: color 0.15s ease-in-out;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: $blue-highlight !important;
+    font-weight: 600;
+}
+
+/* Optional subtle dividers */
+.border-bottom {
+    border-bottom: 1px solid $blue-border !important;
+}
+
+.border-top {
+    border-top: 1px solid $blue-border !important;
+}
+
+/* Optional pill language toggle (light surface) */
+.lang-switch {
+    display: inline-flex;
+    background-color: $blue-soft;
+    border: 1px solid $blue-border;
+    border-radius: 999px;
+    padding: 3px;
+    margin-left: 0.75rem;
+}
+
+.lang-btn {
+    padding: 4px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    text-decoration: none;
+    color: $blue-abyss;
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+.lang-btn.active {
+    background-color: $blue-deep;
+    color: $surface-offwhite;
+    font-weight: 600;
+}
+
+.lang-btn:hover:not(.active) {
+    color: $blue-highlight;
+}
+
+/* Optional outline CV button */
+.btn-cv {
+    background-color: transparent;
+    border: 1px solid $blue-deep;
+    color: $blue-deep;
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+.btn-cv:hover {
+    background-color: $blue-deep;
+    border-color: $blue-deep;
+    color: $surface-offwhite;
+}
+
+/* Optional photo helpers */
+.roundmargin-photo {
+    border-radius: 16px;
+    object-fit: cover;
+    width: 100%;
+    border: 1px solid $blue-border;
 }
 
 /* Keep listing blocks aligned cleanly */
