@@ -1,0 +1,48 @@
+---
+title: "Welcome to my Blogpholio"
+subtitle: ""
+page-layout: article
+about:
+  id: hero-heading
+  template: solana
+  image: assets/profile.jpg
+  image-width: 12em
+  image-shape: round
+  links:
+    - icon: github
+      href: https://github.com/anabodevan
+    - icon: linkedin
+      href: https://linkedin.com/in/analuisabodevan
+    - icon: envelope-fill
+      href: "mailto:anabodevan@github.io"
+listing:
+  - id: projects
+    contents: projects/projects.yml
+    type: default
+    max-items: 3
+    sort: "date desc"
+    fields: [image, title, description]
+  - id: blog
+    contents: "blog/*/index.qmd"
+    type: default
+    max-items: 3
+    sort: "date desc"
+    fields: [image, title, description]
+toc: false
+---
+
+:::{#hero-heading}
+Aspiring computational social scientist. Policy analyst & researcher exploring economics, demography, and impact evaluation. Check out my [Projects](/projects/index.qmd) and [Blog](blog/index.qmd) posts!
+:::
+
+<br>
+
+## Recent Projects
+
+:::{#projects}
+:::
+
+## Recent Blog Posts
+
+:::{#blog}
+:::

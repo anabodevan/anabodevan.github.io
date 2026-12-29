@@ -1,0 +1,36 @@
+project:
+  type: website
+
+execute:
+  freeze: auto
+
+website:
+  title: "Ana Bodevan"
+  favicon: assets/jellyfish.png
+  description: ""
+  navbar:
+    logo: assets/jellyfish.png
+    title: "anabodevan.github.io"
+    border: false
+    style: "docked"
+    search: false
+    left:
+      - text: Projects
+        href: projects\index.qmd
+      - text: Blog
+        href: blog\index.qmd
+    tools:
+      - icon: github
+        href: https://github.com/anabodevan
+      - icon: linkedin
+        href: https://linkedin.com/in/analuisabodevan
+  page-footer:
+    left: >-
+     &#169; 2026 Ana Bodevan &#8729; Made with [Quarto](https://quarto.org)
+    right:
+      - text: favicon by Flaticon
+        href: https://www.flaticon.com/free-icons/jellyfish
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
