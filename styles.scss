@@ -148,10 +148,6 @@ div[class*="quarto-about-"] .about-contents {
     padding: 1.25rem 0;
     border-bottom: 1px solid $blue-border;
 
-    .metadata {
-        display: none; // removes the empty left column
-    }
-
     .body {
         order: 1;
         flex: 1;
@@ -185,4 +181,11 @@ div[class*="quarto-about-"] .about-contents {
         font-size: 1.3rem;
         text-align: left;
     }
+}
+
+.quarto-listing-default .quarto-post .listing-description,
+.quarto-listing-default .quarto-post .listing-description p {
+    text-align: justify;
+    hyphens: auto;
+    margin-bottom: 0;
 }

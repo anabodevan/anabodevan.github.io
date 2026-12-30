@@ -1,24 +1,10 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Welcome to my Blogpholio",
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
     "section": "",
-    "text": "Aspiring computational social scientist. Policy analyst & researcher exploring economics, demography, and impact evaluation. Check out my Projects and Blog posts!"
-  },
-  {
-    "objectID": "index.html#recent-projects",
-    "href": "index.html#recent-projects",
-    "title": "Welcome to my Blogpholio",
-    "section": "Recent Projects",
-    "text": "Recent Projects\n\n\n\n\n\n\n\n\n\n\nUS–China Demography\n\n\n\nPopulation Dynamics and Demographic Aging, 2025–2100\n\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "index.html#recent-blog-posts",
-    "href": "index.html#recent-blog-posts",
-    "title": "Welcome to my Blogpholio",
-    "section": "Recent Blog Posts",
-    "text": "Recent Blog Posts\n\n\n\n\n\n\n\n\n\n\nSecond Post\n\n\n\nPost description for second post\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFirst Post\n\n\n\nPost description for first post\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "US–China Demography\n\n\n\nr\n\ndemography\n\nmodelling\n\n\n\nPopulation Dynamics and Demographic Aging, 2025–2100\n\n\n\nDec 17, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "blog/second-post/index.html",
@@ -42,10 +28,24 @@
     "text": "Second Post\n\n\n\nScience\n\nData\n\n\n\nPost description for second post\n\n\n\nMay 23, 2021\n\n\n\n\n\n\n\n\n\n\n\n\n\nFirst Post\n\n\n\nScience\n\nTechnology\n\n\n\nPost description for first post\n\n\n\nMay 22, 2021\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "projects/index.html",
-    "href": "projects/index.html",
-    "title": "Projects",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome to my Blogpholio",
     "section": "",
-    "text": "US–China Demography\n\n\n\nr\n\ndemography\n\nmodelling\n\n\n\nPopulation Dynamics and Demographic Aging, 2025–2100\n\n\n\nDec 17, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nReproducing The Economist indicators\n\n\n\nr\n\nreproduction\n\neconomics\n\n\n\nReproducing The Economist’ 2026 Economic data, commodities and markets table\n\n\n\nDec 15, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "Aspiring computational social scientist. Policy analyst & researcher exploring economics, demography, and impact evaluation. Check out my Projects and Blog posts!"
+  },
+  {
+    "objectID": "index.html#recent-projects",
+    "href": "index.html#recent-projects",
+    "title": "Welcome to my Blogpholio",
+    "section": "Recent Projects",
+    "text": "Recent Projects\n\n\n\n\n\n\n\n\n\n\nUS–China Demography\n\n\n\nPopulation Dynamics and Demographic Aging, 2025–2100\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#recent-blog-posts",
+    "href": "index.html#recent-blog-posts",
+    "title": "Welcome to my Blogpholio",
+    "section": "Recent Blog Posts",
+    "text": "Recent Blog Posts\n\n\n\n\n\n\n\n\n\n\nSecond Post\n\n\n\nPost description for second post\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFirst Post\n\n\n\nPost description for first post\n\n\n\n\n\n\n\n\nNo matching items"
   }
 ]
