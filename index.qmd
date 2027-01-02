@@ -1,12 +1,12 @@
 ---
-title: "Welcome to my Blogpholio"
+title: "Hi, I'm Ana 👋"
 subtitle: ""
 page-layout: article
 about:
   id: hero-heading
   template: solana
   image: assets/profile.jpg
-  image-width: 12em
+  image-width: 11em
   image-shape: round
   links:
     - icon: github
@@ -32,7 +32,7 @@ toc: false
 ---
 
 :::{#hero-heading}
-Aspiring computational social scientist. Policy analyst & researcher exploring economics, demography, and impact evaluation. Check out my [Projects](/projects/index.qmd) and [Blog](blog/index.qmd) posts!
+Aspiring computational social scientist. I am interested in AI and data governance, development & innovation policy, and data-driven decision making. Check out some of the stuff I worked with below!
 :::
 
 <br>
